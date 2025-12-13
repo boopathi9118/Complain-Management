@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI-Powered Online Complaint Management System
 
 A comprehensive complaint management system powered by AI (Gemini API) with modern web technologies.
@@ -235,3 +236,6 @@ For support and questions:
 
 
 
+=======
+# Complain-Management
+>>>>>>> 3fee5c90ee2c8ac285f380681b77fae90a639070
